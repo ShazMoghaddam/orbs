@@ -2,9 +2,10 @@
 
 ## Unreleased
 
-Site only. `orb.js` and the npm package are unchanged.
+Site and build tools only. `orb.js` and the npm package are unchanged.
 
 - **Desk displays stay awake.** The display page and desk mode now ask again for the screen to stay on if the browser or the computer lets go (after sleep, on low battery), checking every 20 seconds. Before, they only asked when the page opened or the tab came back, so the screensaver could take over on a long run. Desk mode also asks again after you switch tabs and come back, and still lets go when you close it.
+- **Security:** terser, the build tool that makes `orb.min.js`, goes from 5.51.2 to 5.51.4 to fix CVE-2026-140012. Orbs was not affected, as its build does not use source maps, and the built file is identical.
 
 ## 1.8.0 (2026-11-16)
 
